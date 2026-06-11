@@ -188,7 +188,7 @@ def health(request):
 
 **Problem:** A model field typed as `Decimal` (e.g. Django's `DecimalField` with `default=0.00`) is rendered by Pydantic v2 as `{"type": "string", "pattern": ...}` — because decimals are serialized as strings to preserve precision — while its `default`/`example` is emitted as a JSON number. Strict OpenAPI validators reject this internally inconsistent node.
 
-**Solution:** Upgrade to `openapi-ts-client>=1.4.1`, which sanitizes such literals before generation (and honors `skip_validation` on the Angular `$ref`-resolution path). This is the minimum version this package depends on, so a fresh install already includes the fix; if you pinned an older version, run `pip install -U openapi-ts-client`.
+**Solution:** Upgrade to `openapi-ts-client>=1.4.2`, which sanitizes such literals before generation (and honors `skip_validation` on the Angular `$ref`-resolution path). This is the minimum version this package depends on, so a fresh install already includes the fix; if you pinned an older version, run `pip install -U openapi-ts-client`.
 
 #### "Output directory parent is not writable" error
 

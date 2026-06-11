@@ -49,7 +49,7 @@ django_ninja_ts/
 6. Start Django development server
 
 Schema sanitization (coercing string-typed `Decimal` fields whose `default`/`example`
-is a JSON number) lives in `openapi-ts-client` (>=1.4.1) via its `sanitize_spec`, so
+is a JSON number) lives in `openapi-ts-client` (>=1.4.2) via its `sanitize_spec`, so
 this package passes the raw schema straight through to the generator.
 
 **Configuration Validation (`apps.py`):**
