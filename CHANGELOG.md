@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v2.1.1 (2026-06-11)
+
+### Bug Fixes
+
+- **deps**: Require openapi-ts-client>=1.4.1 for Decimal schema fix
+  ([`ba4a3fc`](https://github.com/fa-krug/django-ninja-ts/commit/ba4a3fc2ab79b64b3a5e5d7392d0b604984c7686))
+
+
 ## v2.1.0 (2026-01-25)
 
 
