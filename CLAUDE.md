@@ -48,6 +48,10 @@ django_ninja_ts/
 5. Call `openapi-ts-client` library only if schema changed
 6. Start Django development server
 
+Schema sanitization (coercing string-typed `Decimal` fields whose `default`/`example`
+is a JSON number) lives in `openapi-ts-client` (>=1.4.1) via its `sanitize_spec`, so
+this package passes the raw schema straight through to the generator.
+
 **Configuration Validation (`apps.py`):**
 Django system checks validate all settings at startup:
 - `NINJA_TS_API` - path to NinjaAPI instance (e.g., `"myapp.api.api"`)
